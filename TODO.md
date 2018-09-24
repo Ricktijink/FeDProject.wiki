@@ -6,7 +6,8 @@
 - [ ] Form styling? (Rick)
 
 - [x] Form validation (Luisa)
-- [ ] Form clear after send (Luisa)
+- [x] Form clear after send (Luisa)
+ - Form goes to the "All" page after sending
 - [ ] Date in form (Luisa)
 - [ ] Update / Delete btns per memo detail (Luisa)
 - [ ] Details memo's fixen (Luisa)
