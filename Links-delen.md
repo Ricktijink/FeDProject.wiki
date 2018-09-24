@@ -1,6 +1,9 @@
 Links:
 - https://coursetro.com/posts/code/154/Angular-6-Tutorial---Learn-Angular-6-in-this-Crash-Course
+
+Form select:
 - https://stackoverflow.com/questions/16913094/reset-select-value-to-default
+- https://codepen.io/jnowland/pen/GZLQBw
 
 
 
