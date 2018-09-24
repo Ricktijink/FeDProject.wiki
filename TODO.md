@@ -10,8 +10,9 @@
   - [x] Form goes to the "All" page after sending
 - [x] Date in form (Luisa)
   - [ ] Show automatically the date of today
-- [ ] Update / Delete btns per memo detail (Luisa)
 - [ ] Details memo's fixen (Luisa)
+- [ ] Update / Delete btns per memo detail (Luisa)
+
 
 ## TODO LATER:
 
