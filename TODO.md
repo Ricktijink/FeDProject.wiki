@@ -1,10 +1,10 @@
 ## TODO: 
 
 - [ ] Show number of memo's per subject (Rick)
-- [ ] Date in form (Rick)
+- [ ] Date in form (Luisa)
 - [ ] Form validation (Luisa)
 - [ ] Form clear after send (Luisa)
-- [ ] Animation cards (Rick)
+- [x] Animation cards (Rick)
 - [ ] Details memo's fixen (Luisa)
 - [ ] Update memo's (Rick)
 - [ ] Update / Delete btns per memo detail (Luisa)
