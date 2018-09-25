@@ -10,9 +10,10 @@
 
 - [x] Form validation (Luisa)
 - [x] Form clear after send (Luisa)
-- [x] Form goes to the "All" page after sending
+  - [x] Form goes to the "All" page after sending
+  - [ ] Bug: Needs a extra click to see the new memo.
 - [x] Date in form (Luisa)
-  - [ ] Show automatically the date of today
+  - [ ] Bug: Show automatically the date of today
 - [x] Details memo's fixen (Luisa)
 
 
