@@ -1,6 +1,6 @@
 ## TODO: 
 
-- [ ] Show number of memo's per subject (Rick)
+- [ ] Show number of memo's per subject (Rick -> updateMemo branche, heeft gewerkt maar geeft errors)
 - [x] Animation cards (Rick)
 - [ ] Update memo's (Rick)
 - [ ] Form styling? (Rick)
