@@ -1,6 +1,6 @@
 ## TODO: 
 
-- [ ] Show number of memo's per subject (Rick -> updateMemo branche, heeft gewerkt maar geeft errors)
+- [ ] Show number of memo's per subject (Rick -> zie subjectCount branche, werkt maar geeft compiler issues waardoor deze niet compiled. Dus eerst een werkende branch compilen, dan switchen naar subjectCount brance dan werkt ie)
 - [x] Animation cards (Rick)
 - [ ] Update memo's (Rick)
 - [ ] Form styling? (Rick)
