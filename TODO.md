@@ -34,6 +34,6 @@
 
 ## PAGES:
 
-HOME: Eerste slide ppt? Youngcapital traineeship, periode, groepleden, Naam app
-TUTORIAL: Stappen tutorial, jquery?
-ABOUT: Meer info over de app zelf (hoe op het idee gekomen, waarom etc), en info over ons (achtergrond info)
+- [ ] HOME: Eerste slide ppt? Youngcapital traineeship, periode, groepleden, Naam app (Rick)
+- [ ] TUTORIAL: Stappen tutorial, jquery?
+- [ ] ABOUT: Meer info over de app zelf (hoe op het idee gekomen, waarom etc), en info over ons (achtergrond info)
