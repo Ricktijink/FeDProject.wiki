@@ -4,14 +4,17 @@
 - [x] Animation cards (Rick)
 - [ ] Update memo's (Rick)
 - [ ] Form styling? (Rick)
+- [ ] Update / Delete btns per memo detail (Rick)
+
+***
 
 - [x] Form validation (Luisa)
 - [x] Form clear after send (Luisa)
 - [x] Form goes to the "All" page after sending
 - [x] Date in form (Luisa)
-- [ ] Show automatically the date of today
-- [ ] Details memo's fixen (Luisa)
-- [ ] Update / Delete btns per memo detail (Luisa)
+  - [ ] Show automatically the date of today
+- [x] Details memo's fixen (Luisa)
+
 
 
 ## TODO LATER:
