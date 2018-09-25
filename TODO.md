@@ -7,9 +7,9 @@
 
 - [x] Form validation (Luisa)
 - [x] Form clear after send (Luisa)
-  - [x] Form goes to the "All" page after sending
+- [x] Form goes to the "All" page after sending
 - [x] Date in form (Luisa)
-  - [ ] Show automatically the date of today
+- [ ] Show automatically the date of today
 - [ ] Details memo's fixen (Luisa)
 - [ ] Update / Delete btns per memo detail (Luisa)
 
