@@ -4,7 +4,8 @@
 - [x] Animation cards (Rick)
 - [ ] Update memo's (Rick)
 - [ ] Form styling? (Rick)
-- [ ] Update / Delete btns per memo detail (Rick)
+- [ ] Update btn per memo detail (Rick)
+- [x] Delete btn per memo detail (Rick)
 
 ***
 
