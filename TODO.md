@@ -35,6 +35,7 @@
 - [ ] Mobile?
 - [ ] User systeem (login / register) per persoon eigen memo's
 - [ ] Online database?
+- [ ] Als er geen memo's in een subject zijn aka een subject is leeg dan een bericht tonen "U heeft nog geen memo's aangemaakt" ofzo
 
 ## PAGES:
 
