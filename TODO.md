@@ -1,7 +1,7 @@
 ## TODO: 
 
 - [x] Show number of memo's per subject (Niet schaalbaar)
-  - [ ] Zie subjectCount branche, werkt maar geeft compiler issues waardoor deze niet compiled. Dus eerst een werkende branch compilen, dan switchen naar subjectCount brance dan werkt ie (Schaalbaar)
+  - [x] Show number of memo's per subject (Schaalbaar) (Rick)
 - [x] Animation cards (Rick)
 - [ ] Update memo's (Rick)
 - [ ] Form styling? (Rick)
