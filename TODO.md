@@ -6,7 +6,7 @@
 - [ ] Update memo's (Rick)
 - [ ] Form styling? (Rick)
   - [ ] mediaqueries toevoegen 
-- [ ] Update btn per memo detail (Rick)
+- [x] Edit btn per memo detail (Rick)
 - [x] Delete btn per memo detail (Rick)
 - [ ] Logo app
 
