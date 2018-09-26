@@ -6,6 +6,7 @@
 - [ ] Form styling? (Rick)
 - [ ] Update btn per memo detail (Rick)
 - [x] Delete btn per memo detail (Rick)
+- [ ] Logo app
 
 ***
 
@@ -20,10 +21,11 @@
 
 
 
-## TODO LATER:
+## Presentatie:
 
 - [ ] Presentatie in app verwerken? bij home?
-- [ ] Logo app
+- [ ] Slide met "Wat zouden wij nog willen doen/fixen aan de app"?
+
 
 
 ## TODO als tijd over is:
