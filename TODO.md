@@ -10,6 +10,7 @@
   - [ ] input of edit detail memo disappear when empty
 - [x] Delete btn per memo detail (Rick)
 - [ ] Logo app
+- [ ] CSS Variables aanmaken en deze gebruiken (handig om snel kleuren aan te passen!! (Rick)
 
 ***
 
