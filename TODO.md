@@ -3,7 +3,7 @@
 - [x] Show number of memo's per subject (Niet schaalbaar)
   - [x] Show number of memo's per subject (Schaalbaar) (Rick)
 - [x] Animation cards (Rick)
-- [ ] Update memo's (Rick)
+- [x] Update memo's (Rick)
 - [ ] Form styling? (Rick)
   - [ ] mediaqueries toevoegen 
 - [x] Edit btn per memo detail (Rick)
