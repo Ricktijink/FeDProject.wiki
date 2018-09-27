@@ -22,7 +22,7 @@
 - [x] Details memo's fixen (Luisa)
   - [x] Bug: When memo is opened and deleted the detail page should also be deleted.
 
-
+- Verwijder "id" van memo's  
 
 ## Presentatie:
 
