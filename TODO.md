@@ -23,7 +23,7 @@
   - [x] Bug: When memo is opened and deleted the detail page should also be deleted.
 
 - [ ] Verwijder "id" van memo's  
-- [ ] "X" Detail close button
+- [x] "X" Detail close button
 
 
 ## Presentatie:
