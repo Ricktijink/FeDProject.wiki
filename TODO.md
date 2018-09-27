@@ -7,6 +7,7 @@
 - [ ] Form styling? (Rick)
   - [ ] mediaqueries toevoegen 
 - [x] Edit btn per memo detail (Rick)
+  - [ ] input of edit detail memo disappear when empty
 - [x] Delete btn per memo detail (Rick)
 - [ ] Logo app
 
