@@ -10,7 +10,7 @@
   - [ ] input of edit detail memo disappear when empty
 - [x] Delete btn per memo detail (Rick)
 - [ ] Logo app
-- [ ] CSS Variables aanmaken en deze gebruiken (handig om snel kleuren aan te passen!! (Rick)
+- [ ] CSS Variables aanmaken en deze gebruiken (handig om snel kleuren aan te passen!! https://developer.mozilla.org/en-US/docs/Web/CSS/Using_CSS_variables (Rick)
 
 ***
 
@@ -40,6 +40,7 @@
 - [ ] User systeem (login / register) per persoon eigen memo's
 - [ ] Online database?
 - [ ] Als er geen memo's in een subject zijn aka een subject is leeg dan een bericht tonen "U heeft nog geen memo's aangemaakt" ofzo
+- [ ] Text editor bij form text field om text te kunnen stylen https://github.com/froala/angular-froala-wysiwyg
 
 ## PAGES:
 
