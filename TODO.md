@@ -7,7 +7,7 @@
 - [ ] Form styling? (Rick)
   - [ ] mediaqueries toevoegen 
 - [x] Edit btn per memo detail (Rick)
-  - [ ] input of edit detail memo disappear when empty
+  - [x] input of edit detail memo disappear when empty
 - [x] Delete btn per memo detail (Rick)
 - [ ] Logo app
 - [x] CSS Variables aanmaken en deze gebruiken (handig om snel kleuren aan te passen!! https://developer.mozilla.org/en-US/docs/Web/CSS/Using_CSS_variables (Rick)
