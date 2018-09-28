@@ -19,7 +19,7 @@
   - [x] Form goes to the "All" page after sending
   - [x] Bug: Needs a extra click to see the new memo.
 - [x] Date in form (Luisa)
-  - [ ] Bug: Show automatically the date of today
+  - [x] Bug: Show automatically the date of today
 - [x] Details memo's fixen (Luisa)
   - [x] Bug: When memo is opened and deleted the detail page should also be deleted.
 
