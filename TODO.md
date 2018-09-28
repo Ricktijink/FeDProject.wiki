@@ -10,7 +10,7 @@
   - [ ] input of edit detail memo disappear when empty
 - [x] Delete btn per memo detail (Rick)
 - [ ] Logo app
-- [ ] CSS Variables aanmaken en deze gebruiken (handig om snel kleuren aan te passen!! https://developer.mozilla.org/en-US/docs/Web/CSS/Using_CSS_variables (Rick)
+- [x] CSS Variables aanmaken en deze gebruiken (handig om snel kleuren aan te passen!! https://developer.mozilla.org/en-US/docs/Web/CSS/Using_CSS_variables (Rick)
 
 ***
 
