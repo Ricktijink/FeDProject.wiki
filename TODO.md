@@ -21,7 +21,7 @@
 - [x] Als er geen memo's in een subject zijn aka een subject is leeg dan een bericht tonen "U heeft nog geen memo's aangemaakt" ofzo
 
 ***
-- [ ] Logo app
+- [x] Logo app
 - [ ] Form styling? (Rick)
   - [ ] mediaqueries toevoegen 
 - [ ] Verwijder "id" van memo's  
