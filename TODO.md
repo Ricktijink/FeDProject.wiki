@@ -22,7 +22,7 @@
 
 ***
 - [x] Logo app
-- [ ] Form styling? (Rick)
+- [x] Form styling? (Rick)
   - [ ] mediaqueries toevoegen 
 - [ ] Verwijder "id" van memo's  
 - [ ] mysql memocards aanmaken met echte content (3 a  6 per onderwerp)
@@ -48,5 +48,5 @@
 ## PAGES:
 
 - [ ] HOME: Eerste slide ppt? Youngcapital traineeship, periode, groepleden, Naam app (Rick)
-- [ ] TUTORIAL: Stappen tutorial, jquery?
+- [x] DATABASE: Database overzicht
 - [ ] ABOUT: Meer info over de app zelf (hoe op het idee gekomen, waarom etc), en info over ons (achtergrond info)
