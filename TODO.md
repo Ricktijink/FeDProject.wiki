@@ -24,7 +24,7 @@
 - [x] Logo app
 - [x] Form styling? (Rick)
   - [ ] mediaqueries toevoegen 
-- [ ] Verwijder "id" van memo's  
+- [x] Verwijder "id" van memo's  
 - [ ] mysql memocards aanmaken met echte content (3 a  6 per onderwerp)
 
 ## Presentatie:
