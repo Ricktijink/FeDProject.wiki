@@ -5,7 +5,7 @@ Form select:
 - https://stackoverflow.com/questions/16913094/reset-select-value-to-default
 - https://codepen.io/jnowland/pen/GZLQBw
 - https://www.npmjs.com/package/ng-simple-slideshow
-
+- https://nl.linkedin.com/in/vera-van-der-plas-b603bb117
 
 __
 ***
