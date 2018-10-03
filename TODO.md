@@ -25,18 +25,17 @@
 - [x] Form styling? (Rick)
   - [ ] mediaqueries toevoegen 
 - [x] Verwijder "id" van memo's  
-- [ ] mysql memocards aanmaken met echte content (3 a  6 per onderwerp)
+- [x] mysql memocards aanmaken met echte content (1 per onderwerp)
 
 ## Presentatie:
 
-- [ ] Presentatie in app verwerken? bij home?
-- [ ] Slide met "Wat zouden wij nog willen doen/fixen aan de app"?
+- [x] Presentatie in app verwerken? bij home?
 1. Wat je wilde maken (idee)
 1. Hoe heb je het aangepakt (welke technologien)
 1. Wat ging allemaal goed
 1. Wat ging niet goed (wat moest je laten vallen)
 1. Demo
-
+ - [ ] Slide met "Wat zouden wij nog willen doen/fixen aan de app"?
 
 ## TODO als tijd over is:
 
@@ -47,6 +46,9 @@
 
 ## PAGES:
 
-- [ ] HOME: Eerste slide ppt? Youngcapital traineeship, periode, groepleden, Naam app (Rick)
+- [x] HOME: Eerste slide ppt? Youngcapital traineeship, periode, groepleden, Naam app (Rick)
 - [x] DATABASE: Database overzicht
-- [ ] ABOUT: Meer info over de app zelf (hoe op het idee gekomen, waarom etc), en info over ons (achtergrond info)
+  - [ ] Intro text
+- [x] ABOUT: Meer info over de app zelf (hoe op het idee gekomen, waarom etc), en info over ons (achtergrond info)
+  - [ ] Intro text
+  - [ ] About app text
