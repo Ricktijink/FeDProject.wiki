@@ -1,3 +1,17 @@
+foto's:
+
+https://ibb.co/do936z
+https://ibb.co/mnK36z
+https://ibb.co/k46SYe
+
+
+
+***
+
+
+
+
+
 Links:
 - https://coursetro.com/posts/code/154/Angular-6-Tutorial---Learn-Angular-6-in-this-Crash-Course
 
