@@ -1,8 +1,8 @@
 foto's:
 
-https://ibb.co/n43wRz
-https://ibb.co/iBMNzK
-https://ibb.co/kE2UeK
+* https://ibb.co/n43wRz
+* https://ibb.co/iBMNzK
+* https://ibb.co/kE2UeK
 
 
 ***
